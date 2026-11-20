@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=fniyonshuti" alt="fniyonshuti" /></a> </p>
 
-- 👨‍💻 All of my projects are available at [https://profound-moonbeam-6af009.netlify.app/](https://profound-moonbeam-6af009.netlify.app/)
+- 👨‍💻 All of my projects are available at (https://my-personal-portfolio-theta-five.vercel.app/)
 
 - 📫 How to reach me **nshutifreddy555@gmail.com**
 
